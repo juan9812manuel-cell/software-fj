@@ -1,5 +1,5 @@
 ## Estructura del proyecto
-
+```
 sofware_fj/
 ├── src/
 │   ├── __init__.py
@@ -12,7 +12,8 @@ sofware_fj/
 │   └── servicios.py
 ├── main.py
 └── README.md
-
+```
 ## Ejecución
-
+```
 python main.py
+```
